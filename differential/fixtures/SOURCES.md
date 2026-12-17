@@ -1,0 +1,4 @@
+# Synthetic expected results (2025)
+- [2025 Form 1040 and instructions, Tax Computation Worksheet](https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf#page=80). Single $109,250 × 0.24 − $7,153 = **$19,067**. Joint $148,500 × 0.22 − $10,172 = **$22,498**. Both taxable incomes are over $100,000, so no Tax Table binning applies.
+- [Rev. Proc. 2025-32, §§ 2.08 and 3.01](https://www.irs.gov/irb/2025-45_IRB) and Pub. L. 119-21 §70102(b): standard deductions $15,750 single and $31,500 joint. Do not use the superseded standard-deduction amounts from the original inflation revenue procedure.
+- [Rev. Proc. 2024-40, §2.01](https://www.irs.gov/pub/irs-drop/rp-24-40.pdf#page=5): rate-bracket cross-check. [Form 1040](https://www.irs.gov/pub/irs-prior/f1040--2025.pdf) for line mapping. Given no credits or other taxes, lines 16 and 24 agree. W-2 withholding is intentionally outside the test (no refund or balance-due assertion).

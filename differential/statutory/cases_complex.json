@@ -1,0 +1,1260 @@
+[
+  {
+    "id": "qbi-sstb-single-197299",
+    "provision": "qbi",
+    "title": "Single SSTB: pre-QBI taxable income $197299",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        113049
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 40000,
+      "qbi_ubia": 0,
+      "qbi_sstb": true
+    },
+    "expected": {
+      "agi_11b": 213049,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 20000,
+      "taxable_income_15": 177299
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-sstb-single-197300",
+    "provision": "qbi",
+    "title": "Single SSTB: pre-QBI taxable income $197300",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        113050
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 40000,
+      "qbi_ubia": 0,
+      "qbi_sstb": true
+    },
+    "expected": {
+      "agi_11b": 213050,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 20000,
+      "taxable_income_15": 177300
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-sstb-single-197301",
+    "provision": "qbi",
+    "title": "Single SSTB: pre-QBI taxable income $197301",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        113051
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 40000,
+      "qbi_ubia": 0,
+      "qbi_sstb": true
+    },
+    "expected": {
+      "agi_11b": 213051,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 20000,
+      "taxable_income_15": 177301
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-sstb-single-222300",
+    "provision": "qbi",
+    "title": "Single SSTB: pre-QBI taxable income $222300",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        138050
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 40000,
+      "qbi_ubia": 0,
+      "qbi_sstb": true
+    },
+    "expected": {
+      "agi_11b": 238050,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 10000,
+      "taxable_income_15": 212300
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-sstb-single-247299",
+    "provision": "qbi",
+    "title": "Single SSTB: pre-QBI taxable income $247299",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        163049
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 40000,
+      "qbi_ubia": 0,
+      "qbi_sstb": true
+    },
+    "expected": {
+      "agi_11b": 263049,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 0,
+      "taxable_income_15": 247299
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-sstb-single-247300",
+    "provision": "qbi",
+    "title": "Single SSTB: pre-QBI taxable income $247300",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        163050
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 40000,
+      "qbi_ubia": 0,
+      "qbi_sstb": true
+    },
+    "expected": {
+      "agi_11b": 263050,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 0,
+      "taxable_income_15": 247300
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-sstb-single-247301",
+    "provision": "qbi",
+    "title": "Single SSTB: pre-QBI taxable income $247301",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        163051
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 40000,
+      "qbi_ubia": 0,
+      "qbi_sstb": true
+    },
+    "expected": {
+      "agi_11b": 263051,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 0,
+      "taxable_income_15": 247301
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-wage-limit-mfj-394599",
+    "provision": "qbi",
+    "title": "Joint non-SSTB: no business wage or property limit base, taxable income $394599",
+    "facts": {
+      "filing_status": "married_joint",
+      "state": "CA",
+      "ages": [
+        40,
+        38
+      ],
+      "w2_box1": [
+        286099,
+        40000
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 0,
+      "qbi_ubia": 0,
+      "qbi_sstb": false
+    },
+    "expected": {
+      "agi_11b": 426099,
+      "standard_deduction_12e": 31500,
+      "qbi_deduction_13a": 20000,
+      "taxable_income_15": 374599
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-wage-limit-mfj-394600",
+    "provision": "qbi",
+    "title": "Joint non-SSTB: no business wage or property limit base, taxable income $394600",
+    "facts": {
+      "filing_status": "married_joint",
+      "state": "CA",
+      "ages": [
+        40,
+        38
+      ],
+      "w2_box1": [
+        286100,
+        40000
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 0,
+      "qbi_ubia": 0,
+      "qbi_sstb": false
+    },
+    "expected": {
+      "agi_11b": 426100,
+      "standard_deduction_12e": 31500,
+      "qbi_deduction_13a": 20000,
+      "taxable_income_15": 374600
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-wage-limit-mfj-394601",
+    "provision": "qbi",
+    "title": "Joint non-SSTB: no business wage or property limit base, taxable income $394601",
+    "facts": {
+      "filing_status": "married_joint",
+      "state": "CA",
+      "ages": [
+        40,
+        38
+      ],
+      "w2_box1": [
+        286101,
+        40000
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 0,
+      "qbi_ubia": 0,
+      "qbi_sstb": false
+    },
+    "expected": {
+      "agi_11b": 426101,
+      "standard_deduction_12e": 31500,
+      "qbi_deduction_13a": 20000,
+      "taxable_income_15": 374601
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-wage-limit-mfj-444600",
+    "provision": "qbi",
+    "title": "Joint non-SSTB: no business wage or property limit base, taxable income $444600",
+    "facts": {
+      "filing_status": "married_joint",
+      "state": "CA",
+      "ages": [
+        40,
+        38
+      ],
+      "w2_box1": [
+        336100,
+        40000
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 0,
+      "qbi_ubia": 0,
+      "qbi_sstb": false
+    },
+    "expected": {
+      "agi_11b": 476100,
+      "standard_deduction_12e": 31500,
+      "qbi_deduction_13a": 10000,
+      "taxable_income_15": 434600
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-ubia-dominant",
+    "provision": "qbi",
+    "title": "Non-SSTB above phase-in band: 25% wages plus 2.5% UBIA wins",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        175750
+      ],
+      "qbi_business_income": 100000,
+      "qbi_w2_wages": 10000,
+      "qbi_ubia": 400000,
+      "qbi_sstb": false
+    },
+    "expected": {
+      "agi_11b": 275750,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 12500,
+      "taxable_income_15": 247500
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-net-capital-gain-limit",
+    "provision": "qbi",
+    "title": "Income cap excludes net long-term capital gain; $14,250 ordinary base",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        0
+      ],
+      "qbi_business_income": 30000,
+      "qbi_w2_wages": 0,
+      "qbi_ubia": 0,
+      "qbi_sstb": false,
+      "long_term_capital_gains": 50000
+    },
+    "expected": {
+      "agi_11b": 80000,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 2850,
+      "taxable_income_15": 61400
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-no-2026-minimum",
+    "provision": "qbi",
+    "title": "$1,000 active QBI does not earn $400 minimum in 2025",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        50000
+      ],
+      "qbi_business_income": 1000,
+      "qbi_w2_wages": 0,
+      "qbi_ubia": 0,
+      "qbi_sstb": false
+    },
+    "expected": {
+      "agi_11b": 51000,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 200,
+      "taxable_income_15": 35050
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "qbi-prior-loss-offset",
+    "provision": "qbi",
+    "title": "Taxpayer’s $6,000 qualifying prior-year QBI loss offsets current $10,000",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        55750
+      ],
+      "qbi_business_income": 10000,
+      "qbi_w2_wages": 0,
+      "qbi_ubia": 0,
+      "qbi_sstb": false,
+      "qbi_loss_carryforward": 6000
+    },
+    "expected": {
+      "agi_11b": 65750,
+      "standard_deduction_12e": 15750,
+      "qbi_deduction_13a": 800,
+      "taxable_income_15": 49200
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+      "https://www.irs.gov/instructions/i8995a",
+      "https://www.ecfr.gov/current/title-26/section-1.199A-1"
+    ],
+    "notes": "IRC §199A(a),(b),(d); one domestic materially participated S corporation's K-1 ordinary income equals eligible current-year QBI; wages and UBIA are the business owner’s allocable amounts (not the individual’s W-2 pay). No Schedule 1-A deduction, except where stated no carryforward/REIT/PTP/cooperative amount. 2025 uses $50,000/$100,000 bands, not the post-2025 $75,000/$150,000 bands or $400 minimum. Graded values are whole dollars; retain raw values."
+  },
+  {
+    "id": "salt-single-499999-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $499999, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        499999
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 499999,
+      "salt_deduction_5e": 40000,
+      "itemized_deduction_12e": 75000,
+      "taxable_income_15": 424999
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $40000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-single-500000-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $500000, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        500000
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 500000,
+      "salt_deduction_5e": 40000,
+      "itemized_deduction_12e": 75000,
+      "taxable_income_15": 425000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $40000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-single-500001-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $500001, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        500001
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 500001,
+      "salt_deduction_5e": 40000,
+      "itemized_deduction_12e": 75000,
+      "taxable_income_15": 425001
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $39999.70. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-single-550000-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $550000, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        550000
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 550000,
+      "salt_deduction_5e": 25000,
+      "itemized_deduction_12e": 60000,
+      "taxable_income_15": 490000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $25000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-single-599999-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $599999, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        599999
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 599999,
+      "salt_deduction_5e": 10000,
+      "itemized_deduction_12e": 45000,
+      "taxable_income_15": 554999
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $10000.30. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-single-600000-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $600000, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        600000
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 600000,
+      "salt_deduction_5e": 10000,
+      "itemized_deduction_12e": 45000,
+      "taxable_income_15": 555000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $10000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-single-600001-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $600001, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        600001
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 600001,
+      "salt_deduction_5e": 10000,
+      "itemized_deduction_12e": 45000,
+      "taxable_income_15": 555001
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $10000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-single-300000-paid-39999",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $300000, eligible state/local taxes $39999",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        300000
+      ],
+      "state_income_tax": 39999,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 300000,
+      "salt_deduction_5e": 39999,
+      "itemized_deduction_12e": 74999,
+      "taxable_income_15": 225001
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $39999.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-single-300000-paid-40000",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $300000, eligible state/local taxes $40000",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        300000
+      ],
+      "state_income_tax": 40000,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 300000,
+      "salt_deduction_5e": 40000,
+      "itemized_deduction_12e": 75000,
+      "taxable_income_15": 225000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $40000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-single-300000-paid-40001",
+    "provision": "salt",
+    "title": "2025 SALT single MAGI $300000, eligible state/local taxes $40001",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        300000
+      ],
+      "state_income_tax": 40001,
+      "charitable_cash": 35000
+    },
+    "expected": {
+      "agi_11b": 300000,
+      "salt_deduction_5e": 40000,
+      "itemized_deduction_12e": 75000,
+      "taxable_income_15": 225000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $40000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-mfs-249999-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT MFS MAGI $249999, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "married_separate",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        249999
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000,
+      "spouse_itemizes": true
+    },
+    "expected": {
+      "agi_11b": 249999,
+      "salt_deduction_5e": 20000,
+      "itemized_deduction_12e": 55000,
+      "taxable_income_15": 194999
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $20000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-mfs-250000-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT MFS MAGI $250000, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "married_separate",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        250000
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000,
+      "spouse_itemizes": true
+    },
+    "expected": {
+      "agi_11b": 250000,
+      "salt_deduction_5e": 20000,
+      "itemized_deduction_12e": 55000,
+      "taxable_income_15": 195000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $20000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-mfs-250001-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT MFS MAGI $250001, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "married_separate",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        250001
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000,
+      "spouse_itemizes": true
+    },
+    "expected": {
+      "agi_11b": 250001,
+      "salt_deduction_5e": 20000,
+      "itemized_deduction_12e": 55000,
+      "taxable_income_15": 195001
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $19999.85. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "salt-mfs-300000-property",
+    "provision": "salt",
+    "title": "2025 SALT MFS MAGI $300000, eligible state/local taxes $40000",
+    "facts": {
+      "filing_status": "married_separate",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        300000
+      ],
+      "real_estate_tax": 40000,
+      "spouse_itemizes": true
+    },
+    "expected": {
+      "agi_11b": 300000,
+      "salt_deduction_5e": 12500,
+      "itemized_deduction_12e": 12500,
+      "taxable_income_15": 287500
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $12500.00. Paid qualifying personal real-estate tax; spouse itemizes, so no MFS standard deduction."
+  },
+  {
+    "id": "salt-mfs-350000-paid-50000",
+    "provision": "salt",
+    "title": "2025 SALT MFS MAGI $350000, eligible state/local taxes $50000",
+    "facts": {
+      "filing_status": "married_separate",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        350000
+      ],
+      "state_income_tax": 50000,
+      "charitable_cash": 35000,
+      "spouse_itemizes": true
+    },
+    "expected": {
+      "agi_11b": 350000,
+      "salt_deduction_5e": 5000,
+      "itemized_deduction_12e": 40000,
+      "taxable_income_15": 310000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/instructions/i1040sca",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "notes": "IRC §164(b)(6)–(7), P.L. 119-21 §70120(c), tax years beginning after 2024. Schedule A lines 5d/5e/17; 1040 line 12e. MAGI equals AGI; no foreign exclusions, business taxes or SALT refund. MFS halves final ceiling after reduction and floor (15% effective slope). Exact unrounded SALT reference $5000.00. Eligible cash gifts to qualified public charities ensure itemization without applying the new post-2025 floor."
+  },
+  {
+    "id": "amt-88099",
+    "provision": "amt",
+    "title": "Single AMTI $88099",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        88099
+      ]
+    },
+    "expected": {
+      "agi_11b": 88099,
+      "amti_6251_4": 88099,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 0,
+      "tmt_6251_9": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88100.00, taxable excess $0.00, tentative tax $0.00. Wage-only standard-deduction filer, no preferences beyond standard-deduction addback, no FTC or preferential income. Keep internal intermediate outputs even when final AMT is zero."
+  },
+  {
+    "id": "amt-88100",
+    "provision": "amt",
+    "title": "Single AMTI $88100",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        88100
+      ]
+    },
+    "expected": {
+      "agi_11b": 88100,
+      "amti_6251_4": 88100,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 0,
+      "tmt_6251_9": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88100.00, taxable excess $0.00, tentative tax $0.00. Wage-only standard-deduction filer, no preferences beyond standard-deduction addback, no FTC or preferential income. Keep internal intermediate outputs even when final AMT is zero."
+  },
+  {
+    "id": "amt-88101",
+    "provision": "amt",
+    "title": "Single AMTI $88101",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        88101
+      ]
+    },
+    "expected": {
+      "agi_11b": 88101,
+      "amti_6251_4": 88101,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 1,
+      "tmt_6251_9": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88100.00, taxable excess $1.00, tentative tax $0.26. Wage-only standard-deduction filer, no preferences beyond standard-deduction addback, no FTC or preferential income. Keep internal intermediate outputs even when final AMT is zero."
+  },
+  {
+    "id": "amt-327199",
+    "provision": "amt",
+    "title": "Single AMTI $327199",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        327199
+      ]
+    },
+    "expected": {
+      "agi_11b": 327199,
+      "amti_6251_4": 327199,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 239099,
+      "tmt_6251_9": 62166
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88100.00, taxable excess $239099.00, tentative tax $62165.74. Wage-only standard-deduction filer, no preferences beyond standard-deduction addback, no FTC or preferential income. Keep internal intermediate outputs even when final AMT is zero."
+  },
+  {
+    "id": "amt-327200",
+    "provision": "amt",
+    "title": "Single AMTI $327200",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        327200
+      ]
+    },
+    "expected": {
+      "agi_11b": 327200,
+      "amti_6251_4": 327200,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 239100,
+      "tmt_6251_9": 62166
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88100.00, taxable excess $239100.00, tentative tax $62166.00. Wage-only standard-deduction filer, no preferences beyond standard-deduction addback, no FTC or preferential income. Keep internal intermediate outputs even when final AMT is zero."
+  },
+  {
+    "id": "amt-327201",
+    "provision": "amt",
+    "title": "Single AMTI $327201",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        327201
+      ]
+    },
+    "expected": {
+      "agi_11b": 327201,
+      "amti_6251_4": 327201,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 239101,
+      "tmt_6251_9": 62166
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88100.00, taxable excess $239101.00, tentative tax $62166.28. Wage-only standard-deduction filer, no preferences beyond standard-deduction addback, no FTC or preferential income. Keep internal intermediate outputs even when final AMT is zero."
+  },
+  {
+    "id": "amt-626349",
+    "provision": "amt",
+    "title": "Single AMTI $626349",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        626349
+      ]
+    },
+    "expected": {
+      "agi_11b": 626349,
+      "amti_6251_4": 626349,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 538249,
+      "tmt_6251_9": 145928
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88100.00, taxable excess $538249.00, tentative tax $145927.72. Wage-only standard-deduction filer, no preferences beyond standard-deduction addback, no FTC or preferential income. Keep internal intermediate outputs even when final AMT is zero."
+  },
+  {
+    "id": "amt-626350",
+    "provision": "amt",
+    "title": "Single AMTI $626350",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        626350
+      ]
+    },
+    "expected": {
+      "agi_11b": 626350,
+      "amti_6251_4": 626350,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 538250,
+      "tmt_6251_9": 145928
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88100.00, taxable excess $538250.00, tentative tax $145928.00. Wage-only standard-deduction filer, no preferences beyond standard-deduction addback, no FTC or preferential income. Keep internal intermediate outputs even when final AMT is zero."
+  },
+  {
+    "id": "amt-626351",
+    "provision": "amt",
+    "title": "Single AMTI $626351",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        626351
+      ]
+    },
+    "expected": {
+      "agi_11b": 626351,
+      "amti_6251_4": 626351,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 538251,
+      "tmt_6251_9": 145928
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88099.75, taxable excess $538251.25, tentative tax $145928.35. Wage-only standard-deduction filer, no preferences beyond standard-deduction addback, no FTC or preferential income. Keep internal intermediate outputs even when final AMT is zero."
+  },
+  {
+    "id": "amt-iso-hold",
+    "provision": "amt",
+    "title": "ISO exercise-and-hold ISO adjustment at $420,000 AMTI",
+    "facts": {
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        120000
+      ],
+      "iso_exercise_bargain": 300000,
+      "iso_form_3921": {
+        "shares": 3000,
+        "exercise_price": 10,
+        "fmv_exercise": 110,
+        "same_year_disposition": false
+      }
+    },
+    "expected": {
+      "agi_11b": 120000,
+      "amti_6251_4": 420000,
+      "amt_exemption_6251_5": 88100,
+      "amt_excess_6251_6": 331900,
+      "tmt_6251_9": 88150,
+      "amt_6251_11": 70283
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+      "https://www.irs.gov/instructions/i6251",
+      "https://uscode.house.gov/us/usc/119-118/t26/s56/"
+    ],
+    "notes": "IRC §§55(b),(d), 56(b)(1)(E) standard-deduction addback, Form 6251 lines 2a, 4–9; §70107's expanded 50% exemption phaseout is effective only after 2025. Pre-round exemption $88100.00, taxable excess $331900.00, tentative tax $88150.00. Under §56(b)(3), qualifying stock exercised and held with no forfeiture restrictions yields $300,000 more AMT income than regular income; Form 6251 line 2i. No foreign tax credit or preferential AMT income; regular tax on taxable $104,250 equals $17,867."
+  }
+]

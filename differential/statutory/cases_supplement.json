@@ -1,0 +1,515 @@
+[
+  {
+    "id": "se_tax-01",
+    "provision": "se_tax",
+    "title": "Schedule C profit $432, W-2 Box 3 $0",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        0
+      ],
+      "w2_box3": [
+        0
+      ],
+      "se_income": 432
+    },
+    "expected": {
+      "se_net_earnings": 398.952,
+      "se_tax": 0,
+      "half_se_tax": 0
+    },
+    "authority": [
+      "https://uscode.house.gov/view.xhtml?path=/prelim@title26/subtitleA&edition=prelim",
+      "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+      "https://www.ssa.gov/oact/cola/cbb.html"
+    ],
+    "notes": "IRC \u00a7\u00a71401(a), (b)(1), 1402(a)(12), (b)(1)\u2013(2), 164(f); standard SE method, one business, no farm/church/totalization facts. At $433 test exact earnings only: $399.8755 is a presentation-rounding boundary, so no tax expectation is asserted."
+  },
+  {
+    "id": "se_tax-02",
+    "provision": "se_tax",
+    "title": "Schedule C profit $433, W-2 Box 3 $0",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        0
+      ],
+      "w2_box3": [
+        0
+      ],
+      "se_income": 433
+    },
+    "expected": {
+      "se_net_earnings": 399.8755
+    },
+    "authority": [
+      "https://uscode.house.gov/view.xhtml?path=/prelim@title26/subtitleA&edition=prelim",
+      "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+      "https://www.ssa.gov/oact/cola/cbb.html"
+    ],
+    "notes": "IRC \u00a7\u00a71401(a), (b)(1), 1402(a)(12), (b)(1)\u2013(2), 164(f); standard SE method, one business, no farm/church/totalization facts. At $433 test exact earnings only: $399.8755 is a presentation-rounding boundary, so no tax expectation is asserted."
+  },
+  {
+    "id": "se_tax-03",
+    "provision": "se_tax",
+    "title": "Schedule C profit $434, W-2 Box 3 $0",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        0
+      ],
+      "w2_box3": [
+        0
+      ],
+      "se_income": 434
+    },
+    "expected": {
+      "se_net_earnings": 400.799,
+      "se_tax": 61,
+      "half_se_tax": 31
+    },
+    "authority": [
+      "https://uscode.house.gov/view.xhtml?path=/prelim@title26/subtitleA&edition=prelim",
+      "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+      "https://www.ssa.gov/oact/cola/cbb.html"
+    ],
+    "notes": "IRC \u00a7\u00a71401(a), (b)(1), 1402(a)(12), (b)(1)\u2013(2), 164(f); standard SE method, one business, no farm/church/totalization facts. At $433 test exact earnings only: $399.8755 is a presentation-rounding boundary, so no tax expectation is asserted."
+  },
+  {
+    "id": "se_tax-04",
+    "provision": "se_tax",
+    "title": "Schedule C profit $1000, W-2 Box 3 $176099",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        176099
+      ],
+      "w2_box3": [
+        176099
+      ],
+      "se_income": 1000
+    },
+    "expected": {
+      "se_net_earnings": 923.5,
+      "se_tax": 27,
+      "half_se_tax": 13
+    },
+    "authority": [
+      "https://uscode.house.gov/view.xhtml?path=/prelim@title26/subtitleA&edition=prelim",
+      "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+      "https://www.ssa.gov/oact/cola/cbb.html"
+    ],
+    "notes": "IRC \u00a7\u00a71401(a), (b)(1), 1402(a)(12), (b)(1)\u2013(2), 164(f); standard SE method, one business, no farm/church/totalization facts. At $433 test exact earnings only: $399.8755 is a presentation-rounding boundary, so no tax expectation is asserted."
+  },
+  {
+    "id": "se_tax-05",
+    "provision": "se_tax",
+    "title": "Schedule C profit $1000, W-2 Box 3 $176100",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        176100
+      ],
+      "w2_box3": [
+        176100
+      ],
+      "se_income": 1000
+    },
+    "expected": {
+      "se_net_earnings": 923.5,
+      "se_tax": 27,
+      "half_se_tax": 13
+    },
+    "authority": [
+      "https://uscode.house.gov/view.xhtml?path=/prelim@title26/subtitleA&edition=prelim",
+      "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+      "https://www.ssa.gov/oact/cola/cbb.html"
+    ],
+    "notes": "IRC \u00a7\u00a71401(a), (b)(1), 1402(a)(12), (b)(1)\u2013(2), 164(f); standard SE method, one business, no farm/church/totalization facts. At $433 test exact earnings only: $399.8755 is a presentation-rounding boundary, so no tax expectation is asserted."
+  },
+  {
+    "id": "senior-01",
+    "provision": "senior",
+    "title": "Single age 64, MAGI $75000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        64
+      ],
+      "w2_box1": [
+        75000
+      ],
+      "head_ssn": true
+    },
+    "expected": {
+      "senior_deduction": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7151(d)(5)(C), P.L. 119-21 \u00a770103 (2025\u20132028), Schedule 1-A line 37. Age attained under the IRS birthday convention; valid employment SSN. This is not the additional standard deduction."
+  },
+  {
+    "id": "senior-02",
+    "provision": "senior",
+    "title": "Single age 65, MAGI $74999",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        65
+      ],
+      "w2_box1": [
+        74999
+      ],
+      "head_ssn": true
+    },
+    "expected": {
+      "senior_deduction": 6000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7151(d)(5)(C), P.L. 119-21 \u00a770103 (2025\u20132028), Schedule 1-A line 37. Age attained under the IRS birthday convention; valid employment SSN. This is not the additional standard deduction."
+  },
+  {
+    "id": "senior-03",
+    "provision": "senior",
+    "title": "Single age 65, MAGI $75000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        65
+      ],
+      "w2_box1": [
+        75000
+      ],
+      "head_ssn": true
+    },
+    "expected": {
+      "senior_deduction": 6000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7151(d)(5)(C), P.L. 119-21 \u00a770103 (2025\u20132028), Schedule 1-A line 37. Age attained under the IRS birthday convention; valid employment SSN. This is not the additional standard deduction."
+  },
+  {
+    "id": "senior-04",
+    "provision": "senior",
+    "title": "Single age 65, MAGI $75001",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        65
+      ],
+      "w2_box1": [
+        75001
+      ],
+      "head_ssn": true
+    },
+    "expected": {
+      "senior_deduction": 6000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7151(d)(5)(C), P.L. 119-21 \u00a770103 (2025\u20132028), Schedule 1-A line 37. Age attained under the IRS birthday convention; valid employment SSN. This is not the additional standard deduction."
+  },
+  {
+    "id": "senior-05",
+    "provision": "senior",
+    "title": "Single age 65, MAGI $76000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        65
+      ],
+      "w2_box1": [
+        76000
+      ],
+      "head_ssn": true
+    },
+    "expected": {
+      "senior_deduction": 5940
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7151(d)(5)(C), P.L. 119-21 \u00a770103 (2025\u20132028), Schedule 1-A line 37. Age attained under the IRS birthday convention; valid employment SSN. This is not the additional standard deduction."
+  },
+  {
+    "id": "tips-01",
+    "provision": "tips",
+    "title": "Employee qualified tips $25000; MAGI $149999",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        149999
+      ],
+      "qualified_tips": 25000,
+      "earner_ssn": true
+    },
+    "expected": {
+      "tips_deduction": 25000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7224, P.L. 119-21 \u00a770201 (2025\u20132028), Schedule 1-A line 13. Valid SSN, documented voluntary tips in a qualifying customary occupation, included in Box 1; full $1,000 increments only."
+  },
+  {
+    "id": "tips-02",
+    "provision": "tips",
+    "title": "Employee qualified tips $25000; MAGI $150000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        150000
+      ],
+      "qualified_tips": 25000,
+      "earner_ssn": true
+    },
+    "expected": {
+      "tips_deduction": 25000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7224, P.L. 119-21 \u00a770201 (2025\u20132028), Schedule 1-A line 13. Valid SSN, documented voluntary tips in a qualifying customary occupation, included in Box 1; full $1,000 increments only."
+  },
+  {
+    "id": "tips-03",
+    "provision": "tips",
+    "title": "Employee qualified tips $25000; MAGI $150001",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        150001
+      ],
+      "qualified_tips": 25000,
+      "earner_ssn": true
+    },
+    "expected": {
+      "tips_deduction": 25000
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7224, P.L. 119-21 \u00a770201 (2025\u20132028), Schedule 1-A line 13. Valid SSN, documented voluntary tips in a qualifying customary occupation, included in Box 1; full $1,000 increments only."
+  },
+  {
+    "id": "tips-04",
+    "provision": "tips",
+    "title": "Employee qualified tips $25000; MAGI $151000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        151000
+      ],
+      "qualified_tips": 25000,
+      "earner_ssn": true
+    },
+    "expected": {
+      "tips_deduction": 24900
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7224, P.L. 119-21 \u00a770201 (2025\u20132028), Schedule 1-A line 13. Valid SSN, documented voluntary tips in a qualifying customary occupation, included in Box 1; full $1,000 increments only."
+  },
+  {
+    "id": "tips-05",
+    "provision": "tips",
+    "title": "Employee qualified tips $25000; MAGI $400000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        400000
+      ],
+      "qualified_tips": 25000,
+      "earner_ssn": true
+    },
+    "expected": {
+      "tips_deduction": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7224, P.L. 119-21 \u00a770201 (2025\u20132028), Schedule 1-A line 13. Valid SSN, documented voluntary tips in a qualifying customary occupation, included in Box 1; full $1,000 increments only."
+  },
+  {
+    "id": "overtime-01",
+    "provision": "overtime",
+    "title": "single, FLSA premium $12499, MAGI $149999",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        149999
+      ],
+      "qualified_overtime": 12499,
+      "earner_ssn": true
+    },
+    "expected": {
+      "overtime_deduction": 12499
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7225, P.L. 119-21 \u00a770202 (2025\u20132028), Schedule 1-A line 21. Amount is only the FLSA-required premium, already included in wages, with valid employment SSN. MFS is ineligible."
+  },
+  {
+    "id": "overtime-02",
+    "provision": "overtime",
+    "title": "single, FLSA premium $12500, MAGI $150000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        150000
+      ],
+      "qualified_overtime": 12500,
+      "earner_ssn": true
+    },
+    "expected": {
+      "overtime_deduction": 12500
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7225, P.L. 119-21 \u00a770202 (2025\u20132028), Schedule 1-A line 21. Amount is only the FLSA-required premium, already included in wages, with valid employment SSN. MFS is ineligible."
+  },
+  {
+    "id": "overtime-03",
+    "provision": "overtime",
+    "title": "single, FLSA premium $12501, MAGI $150001",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        150001
+      ],
+      "qualified_overtime": 12501,
+      "earner_ssn": true
+    },
+    "expected": {
+      "overtime_deduction": 12500
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7225, P.L. 119-21 \u00a770202 (2025\u20132028), Schedule 1-A line 21. Amount is only the FLSA-required premium, already included in wages, with valid employment SSN. MFS is ineligible."
+  },
+  {
+    "id": "overtime-04",
+    "provision": "overtime",
+    "title": "single, FLSA premium $12500, MAGI $151000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        151000
+      ],
+      "qualified_overtime": 12500,
+      "earner_ssn": true
+    },
+    "expected": {
+      "overtime_deduction": 12400
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7225, P.L. 119-21 \u00a770202 (2025\u20132028), Schedule 1-A line 21. Amount is only the FLSA-required premium, already included in wages, with valid employment SSN. MFS is ineligible."
+  },
+  {
+    "id": "overtime-05",
+    "provision": "overtime",
+    "title": "married_separate, FLSA premium $12500, MAGI $50000",
+    "facts": {
+      "filing_status": "married_separate",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        50000
+      ],
+      "qualified_overtime": 12500,
+      "earner_ssn": true
+    },
+    "expected": {
+      "overtime_deduction": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s1a--2025.pdf",
+      "https://www.irs.gov/instructions/i1040gi"
+    ],
+    "notes": "IRC \u00a7225, P.L. 119-21 \u00a770202 (2025\u20132028), Schedule 1-A line 21. Amount is only the FLSA-required premium, already included in wages, with valid employment SSN. MFS is ineligible."
+  }
+]

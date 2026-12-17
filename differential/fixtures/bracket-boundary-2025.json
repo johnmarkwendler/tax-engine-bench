@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "tax_year": 2025,
+  "jurisdiction": "US-federal",
+  "assumptions": "Synthetic full-year US and California residents; taxpayers under 65, not blind, not dependents; no dependents, tips, overtime, pre-tax wage adjustments, other income, credits, additions or deductions beyond standard deduction. No itemization or special tax computation.",
+  "cases": [
+    {
+      "id": "single-22-to-24-cutoff",
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        119100
+      ],
+      "expected": {
+        "agi_11b": 119100,
+        "standard_deduction_12e": 15750,
+        "taxable_income_15": 103350,
+        "regular_tax_16": 17651,
+        "total_tax_24": 17651
+      }
+    },
+    {
+      "id": "single-22-to-24-over-cutoff",
+      "filing_status": "single",
+      "state": "CA",
+      "ages": [
+        40
+      ],
+      "w2_box1": [
+        120100
+      ],
+      "expected": {
+        "agi_11b": 120100,
+        "standard_deduction_12e": 15750,
+        "taxable_income_15": 104350,
+        "regular_tax_16": 17891,
+        "total_tax_24": 17891
+      }
+    }
+  ]
+}

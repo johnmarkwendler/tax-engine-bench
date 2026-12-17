@@ -1,0 +1,17 @@
+# TaxBench research sources and pins
+
+A source registry for Cursor and contributors. Acquire third-party components at the original pins from upstream and check licenses. A pronouncement about a current defect needs a new release/date audit; historical pins are for reproduction.
+
+| Source | How TaxBench uses it |
+|---|---|
+| [Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator) · [6.8.5](https://github.com/PSLmodels/Tax-Calculator/tree/6.8.5) · [6.9.1](https://github.com/PSLmodels/Tax-Calculator/tree/6.9.1) | Historical and corrected lanes. The 6.9.x lane requires Python 3.13 or newer. [Original report](https://github.com/PSLmodels/Tax-Calculator/issues/3209) / [upstream fix](https://github.com/PSLmodels/Tax-Calculator/pull/3210). |
+| [PolicyEngine-US](https://github.com/PolicyEngine/policyengine-us) · [2.234.7 on PyPI](https://pypi.org/project/policyengine-us/2.234.7/) · [2.235.1 on PyPI](https://pypi.org/project/policyengine-us/2.235.1/) | Original and freshness-audit packages. Audit source ref [a4d31f3](https://github.com/PolicyEngine/policyengine-us/tree/a4d31f351680bda5a3caea4e8266214b1418342c). |
+| [UsTaxes](https://github.com/ustaxes/UsTaxes) · [1905172](https://github.com/ustaxes/UsTaxes/tree/190517219276e11d43b44473f571772209244ca8) · [app-v0.1.25](https://github.com/ustaxes/UsTaxes/releases/tag/app-v0.1.25) | Native source pin and separate stable release audit. |
+| [Excel1040 publisher](https://sites.google.com/view/incometaxspreadsheet/home/download) | Public reference only; workbook and adapter are not part of this repository. |
+| [Lexifina Lean Tax Models](https://github.com/lexifina/lean-tax-models/tree/4771f36b001581fd91cce1a6bb836fdf4b467364) · [Global Law](https://github.com/lexifina/global-law) · [Lean US Law](https://github.com/lexifina/lean-us-law) · [Tax Calculator Benchmarks](https://github.com/lexifina/tax-calculator-benchmarks) | Native US engine at 4771f36 using Lean 4.35.0; other repositories inform legal/proof and benchmark research, not interchangeable datasets. |
+| [Filed OpenTax](https://github.com/filedcom/opentax) · [v2.7.1](https://github.com/filedcom/opentax/releases/tag/v2.7.1) · [audited main](https://github.com/filedcom/opentax/tree/92b572d243238eca7c4b22837e7797a93b275ceb) · [PR #171](https://github.com/filedcom/opentax/pull/171) | Compiler/runtime pin Bun 1.4.2 for native graph; published CLI and issue-history evidence. |
+| [Invaro AGPL pin](https://github.com/Invaro/opentax-engine/tree/72e1fc73ce0454c20c2fa6e8f7b7b41cd292e261) · [BUSL evaluation-only ref](https://github.com/Invaro/opentax-engine/tree/af4a2a1ec7e348d0f30d57ccee91eb58353d4b98) | Historical opt-in engine vs separately evaluated current build. Keep license lanes distinct. |
+| [Cameron Ehrlich OpenTaxEngine](https://github.com/cameronehrlich/opentaxengine) | Ran a candidate evaluation; not an enrolled engine. |
+| [Harbor](https://github.com/laude-institute/harbor) · [Quarto CLI](https://github.com/quarto-dev/quarto-cli) | Separate evaluation harness and private research publication tooling; not deterministic tax engines. |
+
+Primary authorities: [Public Law 119-21](https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm), [26 USC §164](https://uscode.house.gov/us/usc/t26/s164/), [2025 Schedule A instructions](https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf), [2025 Form 1040 instructions](https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf), [2025 Form 8995-A instructions](https://www.irs.gov/pub/irs-prior/i8995a--2025.pdf).

@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "brackets-99999",
+    "provision": "brackets",
+    "title": "Single ordinary taxable income $99,999",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        115749
+      ]
+    },
+    "expected": {
+      "agi_11b": 115749,
+      "standard_deduction_12e": 15750,
+      "taxable_income_15": 99999,
+      "regular_tax_16": 16909,
+      "total_tax_24": 16909
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71, 3, 63 and P.L.119-21 \u00a770102. Only wages; Form 1040 line16: $99,999 uses Tax Table row [99,950,100,000); at least $100,000 uses the computation worksheet. Line 16 equals line 24 because there are no credits or additional taxes."
+  },
+  {
+    "id": "brackets-100000",
+    "provision": "brackets",
+    "title": "Single ordinary taxable income $100,000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        115750
+      ]
+    },
+    "expected": {
+      "agi_11b": 115750,
+      "standard_deduction_12e": 15750,
+      "taxable_income_15": 100000,
+      "regular_tax_16": 16914,
+      "total_tax_24": 16914
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71, 3, 63 and P.L.119-21 \u00a770102. Only wages; Form 1040 line16: $99,999 uses Tax Table row [99,950,100,000); at least $100,000 uses the computation worksheet. Line 16 equals line 24 because there are no credits or additional taxes."
+  },
+  {
+    "id": "brackets-100001",
+    "provision": "brackets",
+    "title": "Single ordinary taxable income $100,001",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        115751
+      ]
+    },
+    "expected": {
+      "agi_11b": 115751,
+      "standard_deduction_12e": 15750,
+      "taxable_income_15": 100001,
+      "regular_tax_16": 16914,
+      "total_tax_24": 16914
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71, 3, 63 and P.L.119-21 \u00a770102. Only wages; Form 1040 line16: $99,999 uses Tax Table row [99,950,100,000); at least $100,000 uses the computation worksheet. Line 16 equals line 24 because there are no credits or additional taxes."
+  },
+  {
+    "id": "brackets-103349",
+    "provision": "brackets",
+    "title": "Single ordinary taxable income $103,349",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        119099
+      ]
+    },
+    "expected": {
+      "agi_11b": 119099,
+      "standard_deduction_12e": 15750,
+      "taxable_income_15": 103349,
+      "regular_tax_16": 17651,
+      "total_tax_24": 17651
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71, 3, 63 and P.L.119-21 \u00a770102. Only wages; Form 1040 line16: $99,999 uses Tax Table row [99,950,100,000); at least $100,000 uses the computation worksheet. Line 16 equals line 24 because there are no credits or additional taxes."
+  },
+  {
+    "id": "brackets-103350",
+    "provision": "brackets",
+    "title": "Single ordinary taxable income $103,350",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        119100
+      ]
+    },
+    "expected": {
+      "agi_11b": 119100,
+      "standard_deduction_12e": 15750,
+      "taxable_income_15": 103350,
+      "regular_tax_16": 17651,
+      "total_tax_24": 17651
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71, 3, 63 and P.L.119-21 \u00a770102. Only wages; Form 1040 line16: $99,999 uses Tax Table row [99,950,100,000); at least $100,000 uses the computation worksheet. Line 16 equals line 24 because there are no credits or additional taxes."
+  },
+  {
+    "id": "brackets-103351",
+    "provision": "brackets",
+    "title": "Single ordinary taxable income $103,351",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        119101
+      ]
+    },
+    "expected": {
+      "agi_11b": 119101,
+      "standard_deduction_12e": 15750,
+      "taxable_income_15": 103351,
+      "regular_tax_16": 17651,
+      "total_tax_24": 17651
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71, 3, 63 and P.L.119-21 \u00a770102. Only wages; Form 1040 line16: $99,999 uses Tax Table row [99,950,100,000); at least $100,000 uses the computation worksheet. Line 16 equals line 24 because there are no credits or additional taxes."
+  },
+  {
+    "id": "brackets-mfj-206699",
+    "provision": "brackets",
+    "title": "MFJ taxable income $206,699",
+    "facts": {
+      "filing_status": "married_joint",
+      "ages": [
+        40,
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        120000,
+        118199
+      ]
+    },
+    "expected": {
+      "agi_11b": 238199,
+      "standard_deduction_12e": 31500,
+      "taxable_income_15": 206699,
+      "regular_tax_16": 35302,
+      "total_tax_24": 35302
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71, 3, 63. The 22%/24% rate boundary is $206,700 and cents differ though whole-dollar tax is unchanged. No credits or additional taxes."
+  },
+  {
+    "id": "brackets-mfj-206700",
+    "provision": "brackets",
+    "title": "MFJ taxable income $206,700",
+    "facts": {
+      "filing_status": "married_joint",
+      "ages": [
+        40,
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        120000,
+        118200
+      ]
+    },
+    "expected": {
+      "agi_11b": 238200,
+      "standard_deduction_12e": 31500,
+      "taxable_income_15": 206700,
+      "regular_tax_16": 35302,
+      "total_tax_24": 35302
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71, 3, 63. The 22%/24% rate boundary is $206,700 and cents differ though whole-dollar tax is unchanged. No credits or additional taxes."
+  },
+  {
+    "id": "brackets-mfj-206701",
+    "provision": "brackets",
+    "title": "MFJ taxable income $206,701",
+    "facts": {
+      "filing_status": "married_joint",
+      "ages": [
+        40,
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        120000,
+        118201
+      ]
+    },
+    "expected": {
+      "agi_11b": 238201,
+      "standard_deduction_12e": 31500,
+      "taxable_income_15": 206701,
+      "regular_tax_16": 35302,
+      "total_tax_24": 35302
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71, 3, 63. The 22%/24% rate boundary is $206,700 and cents differ though whole-dollar tax is unchanged. No credits or additional taxes."
+  },
+  {
+    "id": "brackets-hoh-100000",
+    "provision": "brackets",
+    "title": "HOH taxable income $100,000, qualifying parent",
+    "facts": {
+      "filing_status": "head_of_household",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        123625
+      ],
+      "dependents": [
+        {
+          "relationship": "parent",
+          "age": 70,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "gross_income": 0,
+          "taxpayer_support_fraction": 1.0,
+          "months_in_taxpayer_home": 12
+        }
+      ],
+      "taxpayer_household_cost_fraction": 1.0
+    },
+    "expected": {
+      "agi_11b": 123625,
+      "standard_deduction_12e": 23625,
+      "taxable_income_15": 100000,
+      "regular_tax_16": 15175
+    },
+    "authority": [
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+    ],
+    "notes": "IRC \u00a7\u00a71(b), 2(b), 63. Unmarried taxpayer paid the full cost of the qualifying parent's home and entire support. ODC is not scored; do not equate line 16 to line 24."
+  },
+  {
+    "id": "eitc-investment-11949",
+    "provision": "eitc",
+    "title": "One qualifying child, bank interest $11,949",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        16000
+      ],
+      "taxable_interest": 11949,
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 27949,
+      "eitc_27a": 3597
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(i) disallows the entire EIC only above $11,950. Use the lesser EIC worksheet lookup at earned income and AGI; AGI rows [27,900,27,950) and [27,950,28,000) explain the $8 below/at difference. Single because taxpayer contributes less than half the cost of the household; no competing claimant."
+  },
+  {
+    "id": "eitc-investment-11950",
+    "provision": "eitc",
+    "title": "One qualifying child, bank interest $11,950",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        16000
+      ],
+      "taxable_interest": 11950,
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 27950,
+      "eitc_27a": 3589
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(i) disallows the entire EIC only above $11,950. Use the lesser EIC worksheet lookup at earned income and AGI; AGI rows [27,900,27,950) and [27,950,28,000) explain the $8 below/at difference. Single because taxpayer contributes less than half the cost of the household; no competing claimant."
+  },
+  {
+    "id": "eitc-investment-11951",
+    "provision": "eitc",
+    "title": "One qualifying child, bank interest $11,951",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        16000
+      ],
+      "taxable_interest": 11951,
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 27951,
+      "eitc_27a": 0
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(i) disallows the entire EIC only above $11,950. Use the lesser EIC worksheet lookup at earned income and AGI; AGI rows [27,900,27,950) and [27,950,28,000) explain the $8 below/at difference. Single because taxpayer contributes less than half the cost of the household; no competing claimant."
+  },
+  {
+    "id": "eitc-earned-19099",
+    "provision": "eitc",
+    "title": "Childless phaseout at wage $19,099",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        19099
+      ],
+      "dependents": [],
+      "valid_ssn": [
+        true
+      ]
+    },
+    "expected": {
+      "agi_11b": 19099,
+      "eitc_27a": 2
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(b). IRS EIC filing table gives $2 for $19,050\u2013$19,099. Separate worksheet note gives $0 from $19,100 through $19,103; eligibility ceases at $19,104."
+  },
+  {
+    "id": "eitc-earned-19104",
+    "provision": "eitc",
+    "title": "Childless phaseout at wage $19,104",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        19104
+      ],
+      "dependents": [],
+      "valid_ssn": [
+        true
+      ]
+    },
+    "expected": {
+      "agi_11b": 19104,
+      "eitc_27a": 0
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(b). IRS EIC filing table gives $2 for $19,050\u2013$19,099. Separate worksheet note gives $0 from $19,100 through $19,103; eligibility ceases at $19,104."
+  },
+  {
+    "id": "eitc-earned-19105",
+    "provision": "eitc",
+    "title": "Childless phaseout at wage $19,105",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        19105
+      ],
+      "dependents": [],
+      "valid_ssn": [
+        true
+      ]
+    },
+    "expected": {
+      "agi_11b": 19105,
+      "eitc_27a": 0
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(b). IRS EIC filing table gives $2 for $19,050\u2013$19,099. Separate worksheet note gives $0 from $19,100 through $19,103; eligibility ceases at $19,104."
+  },
+  {
+    "id": "eitc-age-24",
+    "provision": "eitc",
+    "title": "Childless EITC age 24",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        24
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        10000
+      ],
+      "dependents": [],
+      "valid_ssn": [
+        true
+      ]
+    },
+    "expected": {
+      "agi_11b": 10000,
+      "eitc_27a": 0
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(c)(1)(A)(ii) childless age 25 through 64. July birthday; full-year U.S. citizen/resident home, cannot be anyone else's qualifying child or dependent. The $10,000\u2013$10,049 EIC table grants $649 if eligible."
+  },
+  {
+    "id": "eitc-age-25",
+    "provision": "eitc",
+    "title": "Childless EITC age 25",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        25
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        10000
+      ],
+      "dependents": [],
+      "valid_ssn": [
+        true
+      ]
+    },
+    "expected": {
+      "agi_11b": 10000,
+      "eitc_27a": 649
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(c)(1)(A)(ii) childless age 25 through 64. July birthday; full-year U.S. citizen/resident home, cannot be anyone else's qualifying child or dependent. The $10,000\u2013$10,049 EIC table grants $649 if eligible."
+  },
+  {
+    "id": "eitc-age-26",
+    "provision": "eitc",
+    "title": "Childless EITC age 26",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        26
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        10000
+      ],
+      "dependents": [],
+      "valid_ssn": [
+        true
+      ]
+    },
+    "expected": {
+      "agi_11b": 10000,
+      "eitc_27a": 649
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(c)(1)(A)(ii) childless age 25 through 64. July birthday; full-year U.S. citizen/resident home, cannot be anyone else's qualifying child or dependent. The $10,000\u2013$10,049 EIC table grants $649 if eligible."
+  },
+  {
+    "id": "eitc-age-65",
+    "provision": "eitc",
+    "title": "Childless EITC age 65",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        65
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        10000
+      ],
+      "dependents": [],
+      "valid_ssn": [
+        true
+      ]
+    },
+    "expected": {
+      "agi_11b": 10000,
+      "eitc_27a": 0
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "notes": "IRC \u00a732(c)(1)(A)(ii) childless age 25 through 64. July birthday; full-year U.S. citizen/resident home, cannot be anyone else's qualifying child or dependent. The $10,000\u2013$10,049 EIC table grants $649 if eligible."
+  },
+  {
+    "id": "ctc-magi-199999",
+    "provision": "ctc",
+    "title": "Single one child, MAGI $199,999",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        170000
+      ],
+      "taxable_interest": 29999,
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 199999,
+      "ctc_odc_19": 2200,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a724 and P.L.119-21 \u00a770104 apply to 2025. Schedule 8812 line 10 rounds positive MAGI excess over $200k up to $1k steps; line 11 is 5% of that amount. Regular tax is sufficient to absorb the nonrefundable credit; ACTC zero. No competing claimant."
+  },
+  {
+    "id": "ctc-magi-200000",
+    "provision": "ctc",
+    "title": "Single one child, MAGI $200,000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        170000
+      ],
+      "taxable_interest": 30000,
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 200000,
+      "ctc_odc_19": 2200,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a724 and P.L.119-21 \u00a770104 apply to 2025. Schedule 8812 line 10 rounds positive MAGI excess over $200k up to $1k steps; line 11 is 5% of that amount. Regular tax is sufficient to absorb the nonrefundable credit; ACTC zero. No competing claimant."
+  },
+  {
+    "id": "ctc-magi-200001",
+    "provision": "ctc",
+    "title": "Single one child, MAGI $200,001",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        170000
+      ],
+      "taxable_interest": 30001,
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 200001,
+      "ctc_odc_19": 2150,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a724 and P.L.119-21 \u00a770104 apply to 2025. Schedule 8812 line 10 rounds positive MAGI excess over $200k up to $1k steps; line 11 is 5% of that amount. Regular tax is sufficient to absorb the nonrefundable credit; ACTC zero. No competing claimant."
+  },
+  {
+    "id": "ctc-magi-242999",
+    "provision": "ctc",
+    "title": "Single one child, MAGI $242,999",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        170000
+      ],
+      "taxable_interest": 72999,
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 242999,
+      "ctc_odc_19": 50,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a724 and P.L.119-21 \u00a770104 apply to 2025. Schedule 8812 line 10 rounds positive MAGI excess over $200k up to $1k steps; line 11 is 5% of that amount. Regular tax is sufficient to absorb the nonrefundable credit; ACTC zero. No competing claimant."
+  },
+  {
+    "id": "ctc-magi-243000",
+    "provision": "ctc",
+    "title": "Single one child, MAGI $243,000",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        170000
+      ],
+      "taxable_interest": 73000,
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 243000,
+      "ctc_odc_19": 50,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a724 and P.L.119-21 \u00a770104 apply to 2025. Schedule 8812 line 10 rounds positive MAGI excess over $200k up to $1k steps; line 11 is 5% of that amount. Regular tax is sufficient to absorb the nonrefundable credit; ACTC zero. No competing claimant."
+  },
+  {
+    "id": "ctc-magi-243001",
+    "provision": "ctc",
+    "title": "Single one child, MAGI $243,001",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        170000
+      ],
+      "taxable_interest": 73001,
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 243001,
+      "ctc_odc_19": 0,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a724 and P.L.119-21 \u00a770104 apply to 2025. Schedule 8812 line 10 rounds positive MAGI excess over $200k up to $1k steps; line 11 is 5% of that amount. Regular tax is sufficient to absorb the nonrefundable credit; ACTC zero. No competing claimant."
+  },
+  {
+    "id": "ctc-child-age-16",
+    "provision": "ctc",
+    "title": "Dependent child age 16",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        100000
+      ],
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 16,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 100000,
+      "ctc_odc_19": 2200,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a724,152(c). July birthday; U.S. resident child meeting dependency tests and having timely work-valid SSN. Age 17\u201318 can be other dependent even though not a CTC child. Target combined Form 1040 line19; no competing claimant."
+  },
+  {
+    "id": "ctc-child-age-17",
+    "provision": "ctc",
+    "title": "Dependent child age 17",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        100000
+      ],
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 17,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 100000,
+      "ctc_odc_19": 500,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a724,152(c). July birthday; U.S. resident child meeting dependency tests and having timely work-valid SSN. Age 17\u201318 can be other dependent even though not a CTC child. Target combined Form 1040 line19; no competing claimant."
+  },
+  {
+    "id": "ctc-child-age-18",
+    "provision": "ctc",
+    "title": "Dependent child age 18",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        100000
+      ],
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 18,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true
+      ],
+      "taxpayer_household_cost_fraction": 0.4
+    },
+    "expected": {
+      "agi_11b": 100000,
+      "ctc_odc_19": 500,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a724,152(c). July birthday; U.S. resident child meeting dependency tests and having timely work-valid SSN. Age 17\u201318 can be other dependent even though not a CTC child. Target combined Form 1040 line19; no competing claimant."
+  },
+  {
+    "id": "ctc-mfj-one-ssn",
+    "provision": "ctc",
+    "title": "MFJ one spouse with timely work-eligible SSN and one timely ITIN",
+    "facts": {
+      "filing_status": "married_joint",
+      "ages": [
+        40,
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        100000,
+        0
+      ],
+      "dependents": [
+        {
+          "relationship": "child",
+          "age": 8,
+          "domestic_resident": true,
+          "valid_ssn": true,
+          "months_in_taxpayer_home": 12,
+          "child_own_support_fraction": 0.0
+        }
+      ],
+      "valid_ssn": [
+        true,
+        false
+      ],
+      "valid_itin": [
+        false,
+        true
+      ]
+    },
+    "expected": {
+      "agi_11b": 100000,
+      "ctc_odc_19": 2200,
+      "actc_28": 0
+    },
+    "authority": [
+      "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a724(h)(7), P.L.119-21 \u00a770104. Joint exception for spouse with timely ITIN when the other spouse has a timely valid SSN; qualifying child also has a timely employment-valid SSN. Sufficient liability."
+  },
+  {
+    "id": "capital_gains-single-qualified-div-4349",
+    "provision": "capital_gains",
+    "title": "Single 0% stacking with qualified dividends $4,349",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        59750
+      ],
+      "ordinary_dividends": 4349,
+      "qualified_dividends": 4349
+    },
+    "expected": {
+      "taxable_income_15": 48349,
+      "net_pref_income_rate_0": 4349,
+      "net_pref_income_rate_15": 0,
+      "net_pref_income_rate_20": 0,
+      "regular_tax_16": 5045
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). 1099-DIV box 1a includes 1b; entire amount qualifies, including holding period. The $48,350 0%-bucket is filled above $44,000 ordinary taxable income. Worksheet lines 9/17/20 are rate bases; line 22 $5,045 uses IRS Tax Table [44,000,44,050); line 25 is Form 1040 line 16."
+  },
+  {
+    "id": "capital_gains-single-qualified-div-4350",
+    "provision": "capital_gains",
+    "title": "Single 0% stacking with qualified dividends $4,350",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        59750
+      ],
+      "ordinary_dividends": 4350,
+      "qualified_dividends": 4350
+    },
+    "expected": {
+      "taxable_income_15": 48350,
+      "net_pref_income_rate_0": 4350,
+      "net_pref_income_rate_15": 0,
+      "net_pref_income_rate_20": 0,
+      "regular_tax_16": 5045
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). 1099-DIV box 1a includes 1b; entire amount qualifies, including holding period. The $48,350 0%-bucket is filled above $44,000 ordinary taxable income. Worksheet lines 9/17/20 are rate bases; line 22 $5,045 uses IRS Tax Table [44,000,44,050); line 25 is Form 1040 line 16."
+  },
+  {
+    "id": "capital_gains-single-qualified-div-4351",
+    "provision": "capital_gains",
+    "title": "Single 0% stacking with qualified dividends $4,351",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        59750
+      ],
+      "ordinary_dividends": 4351,
+      "qualified_dividends": 4351
+    },
+    "expected": {
+      "taxable_income_15": 48351,
+      "net_pref_income_rate_0": 4350,
+      "net_pref_income_rate_15": 1,
+      "net_pref_income_rate_20": 0,
+      "regular_tax_16": 5045
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). 1099-DIV box 1a includes 1b; entire amount qualifies, including holding period. The $48,350 0%-bucket is filled above $44,000 ordinary taxable income. Worksheet lines 9/17/20 are rate bases; line 22 $5,045 uses IRS Tax Table [44,000,44,050); line 25 is Form 1040 line 16."
+  },
+  {
+    "id": "capital_gains-single-qualified-div-4450",
+    "provision": "capital_gains",
+    "title": "Single 0% stacking with qualified dividends $4,450",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        59750
+      ],
+      "ordinary_dividends": 4450,
+      "qualified_dividends": 4450
+    },
+    "expected": {
+      "taxable_income_15": 48450,
+      "net_pref_income_rate_0": 4350,
+      "net_pref_income_rate_15": 100,
+      "net_pref_income_rate_20": 0,
+      "regular_tax_16": 5060
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). 1099-DIV box 1a includes 1b; entire amount qualifies, including holding period. The $48,350 0%-bucket is filled above $44,000 ordinary taxable income. Worksheet lines 9/17/20 are rate bases; line 22 $5,045 uses IRS Tax Table [44,000,44,050); line 25 is Form 1040 line 16."
+  },
+  {
+    "id": "capital_gains-mfj-ltcg-6699",
+    "provision": "capital_gains",
+    "title": "Joint 0% stacking with long-term gain distribution $6,699",
+    "facts": {
+      "filing_status": "married_joint",
+      "ages": [
+        40,
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        65000,
+        56500
+      ],
+      "long_term_capital_gains": 6699,
+      "capital_gains_source": "mutual_fund_distribution_no_other_schedule_d_trigger"
+    },
+    "expected": {
+      "taxable_income_15": 96699,
+      "net_pref_income_rate_0": 6699,
+      "net_pref_income_rate_15": 0,
+      "net_pref_income_rate_20": 0,
+      "regular_tax_16": 10326
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). Use ordinary eligible 1099-DIV box 2a, no special capital gain classes or losses. The $96,700 0%-bucket is filled above $90,000 ordinary taxable income. Worksheet line 22 uses IRS Tax Table $10,326 for MFJ and line 25 flows to line 16."
+  },
+  {
+    "id": "capital_gains-mfj-ltcg-6700",
+    "provision": "capital_gains",
+    "title": "Joint 0% stacking with long-term gain distribution $6,700",
+    "facts": {
+      "filing_status": "married_joint",
+      "ages": [
+        40,
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        65000,
+        56500
+      ],
+      "long_term_capital_gains": 6700,
+      "capital_gains_source": "mutual_fund_distribution_no_other_schedule_d_trigger"
+    },
+    "expected": {
+      "taxable_income_15": 96700,
+      "net_pref_income_rate_0": 6700,
+      "net_pref_income_rate_15": 0,
+      "net_pref_income_rate_20": 0,
+      "regular_tax_16": 10326
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). Use ordinary eligible 1099-DIV box 2a, no special capital gain classes or losses. The $96,700 0%-bucket is filled above $90,000 ordinary taxable income. Worksheet line 22 uses IRS Tax Table $10,326 for MFJ and line 25 flows to line 16."
+  },
+  {
+    "id": "capital_gains-mfj-ltcg-6701",
+    "provision": "capital_gains",
+    "title": "Joint 0% stacking with long-term gain distribution $6,701",
+    "facts": {
+      "filing_status": "married_joint",
+      "ages": [
+        40,
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        65000,
+        56500
+      ],
+      "long_term_capital_gains": 6701,
+      "capital_gains_source": "mutual_fund_distribution_no_other_schedule_d_trigger"
+    },
+    "expected": {
+      "taxable_income_15": 96701,
+      "net_pref_income_rate_0": 6700,
+      "net_pref_income_rate_15": 1,
+      "net_pref_income_rate_20": 0,
+      "regular_tax_16": 10326
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). Use ordinary eligible 1099-DIV box 2a, no special capital gain classes or losses. The $96,700 0%-bucket is filled above $90,000 ordinary taxable income. Worksheet line 22 uses IRS Tax Table $10,326 for MFJ and line 25 flows to line 16."
+  },
+  {
+    "id": "capital_gains-single-upper-ltcg-443399",
+    "provision": "capital_gains",
+    "title": "Single 20% stacking with long-term gain distribution $443,399",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        105750
+      ],
+      "long_term_capital_gains": 443399,
+      "capital_gains_source": "mutual_fund_distribution_no_other_schedule_d_trigger"
+    },
+    "expected": {
+      "taxable_income_15": 533399,
+      "net_pref_income_rate_0": 0,
+      "net_pref_income_rate_15": 443399,
+      "net_pref_income_rate_20": 0,
+      "regular_tax_16": 81230
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). Total taxable income crosses $533,400, the last single 15%-tier dollar. Worksheet ordinary component uses the Tax Table ($14,720 at $90k); line 16 excludes separate AMT/NIIT. No special rates, investment interest election, or netting losses."
+  },
+  {
+    "id": "capital_gains-single-upper-ltcg-443400",
+    "provision": "capital_gains",
+    "title": "Single 20% stacking with long-term gain distribution $443,400",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        105750
+      ],
+      "long_term_capital_gains": 443400,
+      "capital_gains_source": "mutual_fund_distribution_no_other_schedule_d_trigger"
+    },
+    "expected": {
+      "taxable_income_15": 533400,
+      "net_pref_income_rate_0": 0,
+      "net_pref_income_rate_15": 443400,
+      "net_pref_income_rate_20": 0,
+      "regular_tax_16": 81230
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). Total taxable income crosses $533,400, the last single 15%-tier dollar. Worksheet ordinary component uses the Tax Table ($14,720 at $90k); line 16 excludes separate AMT/NIIT. No special rates, investment interest election, or netting losses."
+  },
+  {
+    "id": "capital_gains-single-upper-ltcg-443401",
+    "provision": "capital_gains",
+    "title": "Single 20% stacking with long-term gain distribution $443,401",
+    "facts": {
+      "filing_status": "single",
+      "ages": [
+        40
+      ],
+      "state": "CA",
+      "resident_full_year": true,
+      "can_be_claimed_as_dependent": false,
+      "w2_box1": [
+        105750
+      ],
+      "long_term_capital_gains": 443401,
+      "capital_gains_source": "mutual_fund_distribution_no_other_schedule_d_trigger"
+    },
+    "expected": {
+      "taxable_income_15": 533401,
+      "net_pref_income_rate_0": 0,
+      "net_pref_income_rate_15": 443400,
+      "net_pref_income_rate_20": 1,
+      "regular_tax_16": 81230
+    },
+    "authority": [
+      "https://www.irs.gov/irb/2024-45_IRB",
+      "https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf"
+    ],
+    "notes": "IRC \u00a7\u00a71(h),1(j)(5). Total taxable income crosses $533,400, the last single 15%-tier dollar. Worksheet ordinary component uses the Tax Table ($14,720 at $90k); line 16 excludes separate AMT/NIIT. No special rates, investment interest election, or netting losses."
+  }
+]

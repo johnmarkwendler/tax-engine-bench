@@ -1,0 +1,284 @@
+{
+  "fixture_sha256": "0cc5b5289223bf64b09d0cde4c0ce48effc15c989a437e9c3eec6fdc1bc2bd7a",
+  "cases": 1980,
+  "status_totals": {
+    "single": 660,
+    "married_joint": 660,
+    "married_separate": 660
+  },
+  "witnesses": {
+    "liability_zero": {
+      "count": 99,
+      "first_case": "S-495000-0"
+    },
+    "paid_lte_floor": {
+      "count": 495,
+      "first_case": "S-495000-0"
+    },
+    "paid_gt_floor": {
+      "count": 1485,
+      "first_case": "S-495000-10001"
+    },
+    "magi_below_threshold": {
+      "count": 120,
+      "first_case": "S-495000-0"
+    },
+    "magi_at_threshold": {
+      "count": 60,
+      "first_case": "S-500000-0"
+    },
+    "magi_strict_phase": {
+      "count": 1620,
+      "first_case": "S-500001-0"
+    },
+    "magi_at_floor_threshold": {
+      "count": 60,
+      "first_case": "S-600000-0"
+    },
+    "magi_above_floor_threshold": {
+      "count": 120,
+      "first_case": "S-600001-0"
+    },
+    "paid_lt_cap": {
+      "count": 1089,
+      "first_case": "S-495000-0"
+    },
+    "paid_eq_cap": {
+      "count": 21,
+      "first_case": "S-495000-40000"
+    },
+    "paid_gt_cap": {
+      "count": 870,
+      "first_case": "S-495000-40001"
+    },
+    "cap_fractional": {
+      "count": 480,
+      "first_case": "S-500001-0"
+    },
+    "paid_lt_cap_without_fastpath": {
+      "count": 603,
+      "first_case": "S-495000-10001"
+    },
+    "paid_eq_cap_without_fastpath": {
+      "count": 12,
+      "first_case": "S-495000-40000"
+    },
+    "paid_gt_cap_without_fastpath": {
+      "count": 870,
+      "first_case": "S-495000-40001"
+    },
+    "spouse_itemizes_true": {
+      "count": 660,
+      "first_case": "MFS-245000-0"
+    },
+    "spouse_itemizes_false": {
+      "count": 1320,
+      "first_case": "S-495000-0"
+    },
+    "married_joint/liability_zero": {
+      "count": 33,
+      "first_case": "MFJ-495000-0"
+    },
+    "married_joint/paid_lte_floor": {
+      "count": 198,
+      "first_case": "MFJ-495000-0"
+    },
+    "married_joint/paid_gt_floor": {
+      "count": 462,
+      "first_case": "MFJ-495000-10001"
+    },
+    "married_joint/magi_below_threshold": {
+      "count": 40,
+      "first_case": "MFJ-495000-0"
+    },
+    "married_joint/magi_at_threshold": {
+      "count": 20,
+      "first_case": "MFJ-500000-0"
+    },
+    "married_joint/magi_strict_phase": {
+      "count": 540,
+      "first_case": "MFJ-500001-0"
+    },
+    "married_joint/magi_at_floor_threshold": {
+      "count": 20,
+      "first_case": "MFJ-600000-0"
+    },
+    "married_joint/magi_above_floor_threshold": {
+      "count": 40,
+      "first_case": "MFJ-600001-0"
+    },
+    "married_joint/paid_lt_cap": {
+      "count": 424,
+      "first_case": "MFJ-495000-0"
+    },
+    "married_joint/paid_eq_cap": {
+      "count": 7,
+      "first_case": "MFJ-495000-40000"
+    },
+    "married_joint/paid_gt_cap": {
+      "count": 229,
+      "first_case": "MFJ-495000-40001"
+    },
+    "married_joint/cap_fractional": {
+      "count": 160,
+      "first_case": "MFJ-500001-0"
+    },
+    "married_joint/paid_lt_cap_without_fastpath": {
+      "count": 229,
+      "first_case": "MFJ-495000-10001"
+    },
+    "married_joint/paid_eq_cap_without_fastpath": {
+      "count": 4,
+      "first_case": "MFJ-495000-40000"
+    },
+    "married_joint/paid_gt_cap_without_fastpath": {
+      "count": 229,
+      "first_case": "MFJ-495000-40001"
+    },
+    "married_joint/spouse_itemizes_true": {
+      "count": 0,
+      "first_case": null
+    },
+    "married_joint/spouse_itemizes_false": {
+      "count": 660,
+      "first_case": "MFJ-495000-0"
+    },
+    "married_separate/liability_zero": {
+      "count": 33,
+      "first_case": "MFS-245000-0"
+    },
+    "married_separate/paid_lte_floor": {
+      "count": 99,
+      "first_case": "MFS-245000-0"
+    },
+    "married_separate/paid_gt_floor": {
+      "count": 561,
+      "first_case": "MFS-245000-5001"
+    },
+    "married_separate/magi_below_threshold": {
+      "count": 40,
+      "first_case": "MFS-245000-0"
+    },
+    "married_separate/magi_at_threshold": {
+      "count": 20,
+      "first_case": "MFS-250000-0"
+    },
+    "married_separate/magi_strict_phase": {
+      "count": 540,
+      "first_case": "MFS-250001-0"
+    },
+    "married_separate/magi_at_floor_threshold": {
+      "count": 20,
+      "first_case": "MFS-350000-0"
+    },
+    "married_separate/magi_above_floor_threshold": {
+      "count": 40,
+      "first_case": "MFS-350001-0"
+    },
+    "married_separate/paid_lt_cap": {
+      "count": 241,
+      "first_case": "MFS-245000-0"
+    },
+    "married_separate/paid_eq_cap": {
+      "count": 7,
+      "first_case": "MFS-245000-20000"
+    },
+    "married_separate/paid_gt_cap": {
+      "count": 412,
+      "first_case": "MFS-245000-20001"
+    },
+    "married_separate/cap_fractional": {
+      "count": 160,
+      "first_case": "MFS-250001-0"
+    },
+    "married_separate/paid_lt_cap_without_fastpath": {
+      "count": 145,
+      "first_case": "MFS-245000-5001"
+    },
+    "married_separate/paid_eq_cap_without_fastpath": {
+      "count": 4,
+      "first_case": "MFS-245000-20000"
+    },
+    "married_separate/paid_gt_cap_without_fastpath": {
+      "count": 412,
+      "first_case": "MFS-245000-20001"
+    },
+    "married_separate/spouse_itemizes_true": {
+      "count": 660,
+      "first_case": "MFS-245000-0"
+    },
+    "married_separate/spouse_itemizes_false": {
+      "count": 0,
+      "first_case": null
+    },
+    "single/liability_zero": {
+      "count": 33,
+      "first_case": "S-495000-0"
+    },
+    "single/paid_lte_floor": {
+      "count": 198,
+      "first_case": "S-495000-0"
+    },
+    "single/paid_gt_floor": {
+      "count": 462,
+      "first_case": "S-495000-10001"
+    },
+    "single/magi_below_threshold": {
+      "count": 40,
+      "first_case": "S-495000-0"
+    },
+    "single/magi_at_threshold": {
+      "count": 20,
+      "first_case": "S-500000-0"
+    },
+    "single/magi_strict_phase": {
+      "count": 540,
+      "first_case": "S-500001-0"
+    },
+    "single/magi_at_floor_threshold": {
+      "count": 20,
+      "first_case": "S-600000-0"
+    },
+    "single/magi_above_floor_threshold": {
+      "count": 40,
+      "first_case": "S-600001-0"
+    },
+    "single/paid_lt_cap": {
+      "count": 424,
+      "first_case": "S-495000-0"
+    },
+    "single/paid_eq_cap": {
+      "count": 7,
+      "first_case": "S-495000-40000"
+    },
+    "single/paid_gt_cap": {
+      "count": 229,
+      "first_case": "S-495000-40001"
+    },
+    "single/cap_fractional": {
+      "count": 160,
+      "first_case": "S-500001-0"
+    },
+    "single/paid_lt_cap_without_fastpath": {
+      "count": 229,
+      "first_case": "S-495000-10001"
+    },
+    "single/paid_eq_cap_without_fastpath": {
+      "count": 4,
+      "first_case": "S-495000-40000"
+    },
+    "single/paid_gt_cap_without_fastpath": {
+      "count": 229,
+      "first_case": "S-495000-40001"
+    },
+    "single/spouse_itemizes_true": {
+      "count": 0,
+      "first_case": null
+    },
+    "single/spouse_itemizes_false": {
+      "count": 660,
+      "first_case": "S-495000-0"
+    }
+  },
+  "note": "Overlapping semantic conditions, not engine branch instrumentation. Whole dollar form-rounding is separate. Without fastpath means IRS worksheet line 1 exceeds filing-status floor."
+}

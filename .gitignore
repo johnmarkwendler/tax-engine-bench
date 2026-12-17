@@ -1,0 +1,6 @@
+.venv*/
+.cache/
+*.xlsx
+.env*
+__pycache__/
+.state/
